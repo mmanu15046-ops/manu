@@ -1,17 +1,16 @@
-# 🚀 My First Project
-
-Welcome to my project! This is my first GitHub repository.
+# 🚀 Manu's First Project
+Welcome to my project
 ## 📌 About
-This project is created to learn Git and GitHub.
+This is my first project on GitHub.
 
 ## ⚙️ Features
-- Easy to use
 - Beginner friendly
-- Simple structure
-## 💻 How to Run
+- Simple README
+- Learning Git
+
+## 💻 Commands Used
 ```bash
-git clone https://github.com/your-username/your-repo.git
-cd your-repo
----
-## 🌐Add links
-[My GitHub Profile](https://github.com/your-username)
+git init
+git add .
+git commit -m "first commit"
+git push
